@@ -9,7 +9,7 @@ Made with ❤️
 
 ```text
 ┌───────────────────────────────────────────────────────────────────────────────────────┐
-│                 MULTI-APP DISCORD RPC WATCHER (v1.1.0) - UI OVERVIEW                 │
+│                 MULTI-APP DISCORD RPC WATCHER (v1.1.1) - UI OVERVIEW                 │
 └───────────────────────────────────────────────────────────────────────────────────────┘
 
   SYSTEM TRAY MENU                                   MAIN SETTINGS CONFIGURATION WINDOW
